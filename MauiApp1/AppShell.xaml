@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:MauiApp1"
+       x:Class="MauiApp1.AppShell"
+       Shell.TabBarIsVisible="True">
+
+    <!-- Вкладки внизу экрана -->
+    <TabBar>
+
+        <!-- Вкладка с заданием 1 -->
+        <Tab Title="Интеграл" 
+             Icon="icon_integral.png">
+            <ShellContent Route="IntegrationPage"
+                          ContentTemplate="{DataTemplate local:IntegrationPage}" />
+        </Tab>
+
+        <!-- Главная страница -->
+        <Tab Title="Главная" 
+             Icon="icon_home.png">
+            <ShellContent Route="MainPage"
+                          ContentTemplate="{DataTemplate local:MainPage}" />
+        </Tab>
+
+        <!-- Конвертер валют -->
+        <Tab Title="Конвертер" 
+             Icon="icon_currency.png">
+            <ShellContent Route="CurrencyConverterPage"
+                          ContentTemplate="{DataTemplate local:CurrencyConverterPage}" />
+        </Tab>
+
+    </TabBar>
+
+</Shell>

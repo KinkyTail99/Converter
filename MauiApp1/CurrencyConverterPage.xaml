@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.CurrencyConverterPage"
+             Title="Конвертер валют">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <!-- Заголовок -->
+            <Label Text="Конвертер валют НБРБ"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#2196F3" />
+
+            <!-- Блок выбора даты -->
+            <Border BackgroundColor="#E3F2FD"
+                    Stroke="#2196F3"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 10"
+                    Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="1. Выберите дату для получения курсов:"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <DatePicker x:Name="datePicker"
+                                Date="{Binding SelectedDate}"
+                                Format="dd.MM.yyyy"
+                                MaximumDate="{Binding Today}"
+                                MinimumDate="2020-01-01"
+                                HorizontalOptions="Fill"
+                                DateSelected="OnDateSelected" />
+
+                    <Button Text="Загрузить курсы валют"
+                            BackgroundColor="#2196F3"
+                            TextColor="White"
+                            FontSize="16"
+                            HeightRequest="50"
+                            Clicked="OnLoadRatesClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Блок отображения курсов -->
+            <Border BackgroundColor="#F3E5F5"
+                    Stroke="#9C27B0"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 10"
+                    Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="2. Курсы валют НБРБ на выбранную дату:"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#9C27B0" />
+
+                    <ActivityIndicator x:Name="loadingIndicator"
+                                       IsRunning="False"
+                                       Color="#2196F3"
+                                       HorizontalOptions="Center" />
+
+                    <Label x:Name="ratesStatusLabel"
+                           Text="Курсы не загружены"
+                           FontSize="14"
+                           TextColor="#666" />
+
+                    <CollectionView x:Name="ratesCollectionView"
+                                    HeightRequest="200"
+                                    IsVisible="False">
+                        <CollectionView.ItemsLayout>
+                            <LinearItemsLayout Orientation="Vertical" ItemSpacing="10" />
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Border BackgroundColor="White"
+                                        Stroke="#E0E0E0"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 8"
+                                        Padding="10">
+                                    <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto">
+                                        <Label Text="{Binding CurName}"
+                                               Grid.Row="0" Grid.Column="0"
+                                               FontSize="14"
+                                               FontAttributes="Bold" />
+
+                                        <Label Text="{Binding CurAbbreviation}"
+                                               Grid.Row="0" Grid.Column="1"
+                                               FontSize="12"
+                                               TextColor="#666"
+                                               HorizontalOptions="End" />
+
+                                        <Label Text="{Binding CurScale, StringFormat='{0} ед.'}"
+                                               Grid.Row="1" Grid.Column="0"
+                                               FontSize="12"
+                                               TextColor="#999" />
+
+                                        <Label Text="{Binding CurOfficialRate, StringFormat='{0:F4} BYN'}"
+                                               Grid.Row="1" Grid.Column="1"
+                                               FontSize="14"
+                                               FontAttributes="Bold"
+                                               TextColor="#4CAF50"
+                                               HorizontalOptions="End" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Блок конвертации -->
+            <Border BackgroundColor="#E8F5E9"
+                    Stroke="#4CAF50"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 10"
+                    Padding="15">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="3. Конвертер валют:"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#4CAF50" />
+
+                    <!-- Выбор валюты -->
+                    <Label Text="Выберите валюту для конвертации:"
+                           FontSize="14" />
+
+                    <Picker x:Name="currencyPicker"
+                            Title="Выберите валюту"
+                            ItemDisplayBinding="{Binding CurName}"
+                            SelectedIndexChanged="OnCurrencySelected"
+                            HeightRequest="50"
+                            IsEnabled="False" />
+
+                    <!-- Конвертация BYN → Валюта -->
+                    <Grid ColumnDefinitions="*,Auto,*" 
+                          ColumnSpacing="10"
+                          RowSpacing="10">
+
+                        <Label Text="Сумма в BYN:"
+                               Grid.Column="0"
+                               VerticalOptions="Center" />
+
+                        <Entry x:Name="bynEntry"
+                               Text="100"
+                               Keyboard="Numeric"
+                               Grid.Column="1"
+                               WidthRequest="150"
+                               TextChanged="OnBynAmountChanged"
+                               IsEnabled="False" />
+
+                        <Button Text="→"
+                                Grid.Column="2"
+                                WidthRequest="50"
+                                HeightRequest="40"
+                                BackgroundColor="#2196F3"
+                                TextColor="White"
+                                Clicked="OnConvertToCurrencyClicked"
+                                IsEnabled="False" />
+                    </Grid>
+
+                    <!-- Конвертация Валюта → BYN -->
+                    <Grid ColumnDefinitions="*,Auto,*" 
+                          ColumnSpacing="10"
+                          RowSpacing="10">
+
+                        <Label Text="Сумма в валюте:"
+                               Grid.Column="0"
+                               VerticalOptions="Center" />
+
+                        <Entry x:Name="currencyEntry"
+                               Text="0"
+                               Keyboard="Numeric"
+                               Grid.Column="1"
+                               WidthRequest="150"
+                               TextChanged="OnCurrencyAmountChanged"
+                               IsEnabled="False" />
+
+                        <Button Text="→"
+                                Grid.Column="2"
+                                WidthRequest="50"
+                                HeightRequest="40"
+                                BackgroundColor="#2196F3"
+                                TextColor="White"
+                                Clicked="OnConvertToBynClicked"
+                                IsEnabled="False" />
+                    </Grid>
+
+                    <!-- Результат -->
+                    <Frame BackgroundColor="#FFF3E0"
+                           Padding="10"
+                           CornerRadius="8">
+                        <Label x:Name="resultLabel"
+                               Text="Результат конвертации появится здесь"
+                               FontSize="14"
+                               HorizontalOptions="Center"
+                               TextColor="#FF9800" />
+                    </Frame>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Информация о курсах -->
+            <Label Text="Данные предоставлены Национальным банком Республики Беларусь"
+                   FontSize="12"
+                   TextColor="#999"
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

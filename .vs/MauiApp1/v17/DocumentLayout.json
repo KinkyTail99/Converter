@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MauiApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\currencyconverterpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\currencyconverterpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\currencyconverterpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\currencyconverterpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\services\\nbrbapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\services\\nbrbapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\services\\inbrbapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\services\\inbrbapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\models\\rate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\models\\rate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\models\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\models\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\mauiapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\mauiapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\integrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\integrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|d:\\mauiapp1\\mauiapp1\\integrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CBCB713-2142-48A1-B458-4F96C44548E9}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\integrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\AppShell.xaml",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\AppShell.xaml",
+              "RelativeToolTip": "MauiApp1\\AppShell.xaml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-25T07:50:29.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\MainPage.xaml.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:27:43.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrencyConverterPage.xaml",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\CurrencyConverterPage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\CurrencyConverterPage.xaml",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\CurrencyConverterPage.xaml",
+              "RelativeToolTip": "MauiApp1\\CurrencyConverterPage.xaml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAuwNEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-25T08:52:28.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\MainPage.xaml",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\MainPage.xaml",
+              "RelativeToolTip": "MauiApp1\\MainPage.xaml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAACkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-25T08:28:06.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CurrencyConverterPage.xaml.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\CurrencyConverterPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\CurrencyConverterPage.xaml.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\CurrencyConverterPage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\CurrencyConverterPage.xaml.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAUwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:52:56.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "INbrbApiService.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\Services\\INbrbApiService.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Services\\INbrbApiService.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\Services\\INbrbApiService.cs",
+              "RelativeToolTip": "MauiApp1\\Services\\INbrbApiService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:50:11.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Rate.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\Models\\Rate.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Models\\Rate.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\Models\\Rate.cs",
+              "RelativeToolTip": "MauiApp1\\Models\\Rate.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:49:30.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NbrbApiService.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\Services\\NbrbApiService.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Services\\NbrbApiService.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\Services\\NbrbApiService.cs",
+              "RelativeToolTip": "MauiApp1\\Services\\NbrbApiService.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAUwIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:51:21.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\MauiProgram.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\MauiProgram.cs",
+              "RelativeToolTip": "MauiApp1\\MauiProgram.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:26:08.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Currency.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\Models\\Currency.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Models\\Currency.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\Models\\Currency.cs",
+              "RelativeToolTip": "MauiApp1\\Models\\Currency.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:48:22.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MauiApp1.csproj",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\MauiApp1.csproj",
+              "RelativeDocumentMoniker": "MauiApp1\\MauiApp1.csproj",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\MauiApp1.csproj",
+              "RelativeToolTip": "MauiApp1\\MauiApp1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-25T08:19:51.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IntegrationPage.xaml.cs",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\IntegrationPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\IntegrationPage.xaml.cs",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\IntegrationPage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\IntegrationPage.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:49:39.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IntegrationPage.xaml",
+              "DocumentMoniker": "D:\\MauiApp1\\MauiApp1\\IntegrationPage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\IntegrationPage.xaml",
+              "ToolTip": "D:\\MauiApp1\\MauiApp1\\IntegrationPage.xaml",
+              "RelativeToolTip": "MauiApp1\\IntegrationPage.xaml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwDUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-25T07:48:13.173Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

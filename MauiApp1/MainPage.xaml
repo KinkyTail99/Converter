@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             Title="Главная">
+
+    <VerticalStackLayout Spacing="30" Padding="30" VerticalOptions="Center">
+
+        <Label Text="Индивидуальная работа №1"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#2196F3" />
+
+        <Label Text=".NET MAUI приложение"
+               FontSize="20"
+               HorizontalOptions="Center"
+               TextColor="#666" />
+
+        <Frame BackgroundColor="#E3F2FD" 
+               Padding="20"
+               CornerRadius="10">
+            <VerticalStackLayout Spacing="15">
+
+                <Button Text="Перейти к заданию 1 (Интеграл)"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        FontSize="16"
+                        HeightRequest="50"
+                        Clicked="OnGoToTask1Clicked" />
+
+                <Button Text="Перейти к конвертеру валют"
+                        BackgroundColor="#2196F3"
+                        TextColor="White"
+                        FontSize="16"
+                        HeightRequest="50"
+                        Clicked="OnGoToConverterClicked" />
+
+            </VerticalStackLayout>
+        </Frame>
+
+        <Label Text="Выполнил: [Шабетник А.И.]"
+               FontSize="14"
+               HorizontalOptions="Center"
+               TextColor="#999" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
